@@ -41,6 +41,35 @@ const rules = {
 
 Every key name under rule are named with the concept of event, and they are also Array type which means we can have a list to make sure the values are actually we need. Every check rule can have their message and level. Cause the rule are defined in event angle. So we can execute when we need or different value validated with same rule depending on the user's design.
 
+## Rule Type
+
+Now we only support some rule. 
+
+- 'type|type:number'
+
+> Check input's typeof
+
+- 'length|min:1;max:6'
+
+> Check the string's length between min and max. Otherwise, we can check min or max only like 'length|min:4'
+
+- 'absLength|absLength:7'
+
+> Check the string's absolute length like string.length === absLength
+
+- 'range|min:20;max:30'
+
+> Check the number's range between min and max. Otherwise, we can check min or max only like 'range|min:4'
+
+- 'absValue|absValue:1024'
+
+> Check the number's absolute value like number === absValue
+
+- 'format|type:email'
+  (For now, we only support email format. It will support more usual format.)
+
+It is expected to have some rule usable.
+
 ## Methods
 
 Firstly we have to implement it, when we want to use the validator. 
