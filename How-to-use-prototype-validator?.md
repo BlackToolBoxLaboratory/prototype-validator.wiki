@@ -25,21 +25,39 @@ const rules = {
   'accChange' : [
     {
       rule    : 'length|min:2;max:6;',
-      message : 'length error',
+      message : 'Length error',
       level   : 'error'
     }
   ],
   'pwdChange' : [
     {
       rule    : 'absLength|absLength:6',
-      message : 'password input error',
+      message : 'Password input error',
       level   : 'error'
+    }
+  ],
+  'portChange' : [
+    {
+      rule    : 'range|min:1;max:65535',
+      message : 'Port limited between 1-65535',
+      level   : 'error'
+    },
+    {
+      rule    : 'range|min:1;max:1023',
+      message : 'It may have some conflict with some well known service, while using the port between 1-1023.',
+      level   : 'warning'
     }
   ]
 };
 ```
 
 Every key name under rule are named with the concept of event, and they are also Array type which means we can have a list to make sure the values are actually we need. Every check rule can have their message and level. Cause the rule are defined in event angle. So we can execute when we need or different value validated with same rule depending on the user's design.
+
+- rule: Rule config included type and parameters.
+
+- message: Message for while fail.
+
+- level: Means the importance of the rule. For the situation when we do classify the level of rule.
 
 ## Rule Type
 
