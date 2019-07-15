@@ -108,7 +108,11 @@ const structureStatus = function() {
 };
 ```
 
-Then 'none' are their initial state, 'pass' means the value pass all rule which means it may be the value we except.
+We have two kept status: 
+
+- **'none'** are their initial state
+
+- **'pass'** means the value pass all rule which means it may be the value we except.
 
 # Beta Version
 
