@@ -53,11 +53,11 @@ const rules = {
 
 Every key name under rule are named with the concept of event, and they are also Array type which means we can have a list to make sure the values are actually we need. Every check rule can have their message and level. Cause the rule are defined in event angle. So we can execute when we need or different value validated with same rule depending on the user's design.
 
-- rule: Rule config included type and parameters.
+- **rule**: Rule config included type and parameters.
 
-- message: Message for while fail.
+- **message**: Message for while fail.
 
-- level: Means the importance of the rule. For the situation when we do classify the level of rule.
+- **level**: Means the importance of the rule. For the situation when we do classify the level of rule.
 
 ## Rule Type
 
