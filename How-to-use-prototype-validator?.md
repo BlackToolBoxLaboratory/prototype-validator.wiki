@@ -66,7 +66,8 @@ Now we only support some rule.
 > Check the number's absolute value like number === absValue
 
 - 'format|type:email'
-  (For now, we only support email format. It will support more usual format.)
+
+> For now, we only support email format. It will support more usual format.
 
 It is expected to have some rule usable.
 
